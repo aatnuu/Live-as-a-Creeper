@@ -1,0 +1,9 @@
+name: Live_as_a_Creeper
+version: '${version}'
+
+main: aatnuu.github.liveAsACreeper.LiveAsACreeper
+api-version: '26.3'
+load: POSTWORLD
+
+commands:
+  becreeper:
