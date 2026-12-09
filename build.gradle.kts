@@ -35,5 +35,5 @@ tasks {
 
 tasks.jar {
     archiveFileName.set("${project.name}.jar")
-    destinationDirectory.set(file("D:\\MCServers\\Live as a Creeper\\plugins"))
+    destinationDirectory.set(file(""))
 }
